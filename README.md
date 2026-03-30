@@ -13,15 +13,15 @@
 
 ### 1. Modern User Authentication
 Clean, intuitive login interface supporting both student and administrative roles.
-![User Login](screenshots/01-login.png)
+![User Login](screenshots/02-dashboard.png)
 
 ### 2. Intelligent Chat Dashboard
 A system-aware, modern chat UI providing seamless interaction.
-![Chat Dashboard](screenshots/02-dashboard.png)
+![Chat Dashboard](screenshots/03-chat-response.png)
 
 ### 3. Context-Aware Responses
 The bot provides detailed, structured answers based strictly on institutional knowledge.
-![Chat Response](screenshots/03-chat-response.png)
+![Chat Response](screenshots/01-login.png)
 
 ### 4. Secure Admin Panel
 Restricted access for college administrators to upload documents and manage the knowledge base.
